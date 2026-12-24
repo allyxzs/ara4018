@@ -1,0 +1,12 @@
+# Crystal
+/bin/
+/lib/
+.shards/
+*.dwarf
+
+# Node
+node_modules/
+
+# OS / editor
+.DS_Store
+*.swp
